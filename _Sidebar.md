@@ -1,5 +1,5 @@
 ## [Home](Home)
-1. Información Personalizada
+1. [Información](Contact)
 
 ## Body
 
